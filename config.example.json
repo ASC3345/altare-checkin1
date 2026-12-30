@@ -1,0 +1,17 @@
+{
+  "notify_url": "https://notify.waylon.eu.cc/send",
+  "notify_key": "",
+  "notify_already_claimed": true,
+  "accounts": [
+    {
+      "name": "主账号",
+      "email": "you@example.com",
+      "password": "your-password"
+    },
+    {
+      "name": "第二个账号（不需要就删掉这一项）",
+      "email": "second@example.com",
+      "password": "your-password"
+    }
+  ]
+}

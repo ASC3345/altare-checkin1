@@ -1,0 +1,8 @@
+config.json
+profiles/
+screenshots/
+logs/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
